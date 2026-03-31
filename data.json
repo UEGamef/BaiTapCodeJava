@@ -1,0 +1,247 @@
+{
+  "departments": [
+    {
+      "maKhoa": "CNDPT",
+      "tenKhoa": "Đa Phương Tiện",
+      "soDienThoai": "0987654321",
+      "email": "dpt@gmail.com",
+      "vanPhong": "A3"
+    },
+    {
+      "maKhoa": "CNTT",
+      "tenKhoa": "Công Nghệ Thông Tin",
+      "soDienThoai": "0987654321",
+      "email": "cntt@gmail.com",
+      "vanPhong": "A1"
+    },
+    {
+      "maKhoa": "DTVT",
+      "tenKhoa": "Điện Tử Viễn Thông",
+      "soDienThoai": "0987654345",
+      "email": "dtvt@gmail.com",
+      "vanPhong": "A2"
+    },
+    {
+      "maKhoa": "XD",
+      "tenKhoa": "Xây Dựng",
+      "soDienThoai": "0123321123",
+      "email": "xd@gmail.com",
+      "vanPhong": "A3"
+    },
+    {
+      "maKhoa": "TK\u0026PT Game",
+      "tenKhoa": "Game",
+      "soDienThoai": "0987789921",
+      "email": "game@gmail.com",
+      "vanPhong": "A2"
+    }
+  ],
+  "classes": [
+    {
+      "maLop": "D24CQPT01-B",
+      "tenLop": "DPT01",
+      "khoa": "Đa Phương Tiện",
+      "nienKhoa": "2024-2028"
+    },
+    {
+      "maLop": "D24CQXD01",
+      "tenLop": "D24XD01",
+      "khoa": "Xây Dựng",
+      "nienKhoa": "2024-2028"
+    },
+    {
+      "maLop": "D24CQCN01",
+      "tenLop": "D24CN01",
+      "khoa": "Công Nghệ Thông Tin",
+      "nienKhoa": "2024-2028"
+    },
+    {
+      "maLop": "D24CQGA01",
+      "tenLop": "D24GA01",
+      "khoa": "Game",
+      "nienKhoa": "2024-2028"
+    }
+  ],
+  "students": [
+    {
+      "maSV": "B24DCPT190",
+      "ho": "Nguyễn Văn",
+      "ten": "A",
+      "gioiTinh": "Nam",
+      "soDienThoai": "0987612345",
+      "email": "dqf@gmail.com",
+      "cccd": "0987654321",
+      "ngaySinh": "2026-03-15",
+      "diaChi": "Nghệ An",
+      "maLop": "D24CQPT01-B"
+    },
+    {
+      "maSV": "B24DCGA111",
+      "ho": "Trần Thị",
+      "ten": "Quỳnh",
+      "gioiTinh": "Nữ",
+      "soDienThoai": "0789987456",
+      "email": "ttq@gmail.com",
+      "cccd": "020304050607",
+      "ngaySinh": "2006-03-30",
+      "diaChi": "Nghệ An",
+      "maLop": "D24CQGA01"
+    },
+    {
+      "maSV": "B24DCXD001",
+      "ho": "Đậu Đức",
+      "ten": "Tú",
+      "gioiTinh": "Nam",
+      "soDienThoai": "0345876789",
+      "email": "ddt@gmail.com",
+      "cccd": "020304050607",
+      "ngaySinh": "2006-03-24",
+      "diaChi": "Hà Nội",
+      "maLop": "D24CQXD01"
+    },
+    {
+      "maSV": "B24DCCN999",
+      "ho": "Ngô Bá",
+      "ten": "Khá",
+      "gioiTinh": "Nam",
+      "soDienThoai": "0234432678",
+      "email": "nbk@gmail.com",
+      "cccd": "050306030204",
+      "ngaySinh": "2006-03-24",
+      "diaChi": "Nam Định",
+      "maLop": "D24CQCN01"
+    }
+  ],
+  "subjects": [
+    {
+      "maMonHoc": "CDIT2021",
+      "tenMonHoc": "OOP",
+      "soTinChi": 3,
+      "trongSoChuyenCan": 0.1,
+      "trongSoQuaTrinh": 0.3,
+      "trongSoCuoiKy": 0.6
+    },
+    {
+      "maMonHoc": "INT1011",
+      "tenMonHoc": "Cơ Sở Dữ liệu",
+      "soTinChi": 3,
+      "trongSoChuyenCan": 0.1,
+      "trongSoQuaTrinh": 0.2,
+      "trongSoCuoiKy": 0.7
+    },
+    {
+      "maMonHoc": "BASE1000",
+      "tenMonHoc": "Giải Tích",
+      "soTinChi": 3,
+      "trongSoChuyenCan": 0.1,
+      "trongSoQuaTrinh": 0.4,
+      "trongSoCuoiKy": 0.5
+    },
+    {
+      "maMonHoc": "BASE1001",
+      "tenMonHoc": "Đại Số",
+      "soTinChi": 3,
+      "trongSoChuyenCan": 0.1,
+      "trongSoQuaTrinh": 0.25,
+      "trongSoCuoiKy": 0.65
+    }
+  ],
+  "grades": [
+    {
+      "maSV": "B24DCPT190",
+      "maMonHoc": "CDIT2021",
+      "hocKy": "2023.2",
+      "diemChuyenCan": 10.0,
+      "diemQuaTrinh": 10.0,
+      "diemCuoiKy": 8.0
+    },
+    {
+      "maSV": "B24DCPT190",
+      "maMonHoc": "INT1011",
+      "hocKy": "2024.1",
+      "diemChuyenCan": 10.0,
+      "diemQuaTrinh": 9.0,
+      "diemCuoiKy": 9.0
+    },
+    {
+      "maSV": "B24DCPT190",
+      "maMonHoc": "BASE1001",
+      "hocKy": "2024.2",
+      "diemChuyenCan": 8.0,
+      "diemQuaTrinh": 8.0,
+      "diemCuoiKy": 8.0
+    },
+    {
+      "maSV": "B24DCPT190",
+      "maMonHoc": "BASE1000",
+      "hocKy": "2024.1",
+      "diemChuyenCan": 7.0,
+      "diemQuaTrinh": 7.0,
+      "diemCuoiKy": 7.0
+    },
+    {
+      "maSV": "B24DCGA111",
+      "maMonHoc": "CDIT2021",
+      "hocKy": "2024.1",
+      "diemChuyenCan": 7.0,
+      "diemQuaTrinh": 7.0,
+      "diemCuoiKy": 7.0
+    },
+    {
+      "maSV": "B24DCGA111",
+      "maMonHoc": "INT1011",
+      "hocKy": "2024.3",
+      "diemChuyenCan": 8.0,
+      "diemQuaTrinh": 8.0,
+      "diemCuoiKy": 8.0
+    },
+    {
+      "maSV": "B24DCGA111",
+      "maMonHoc": "BASE1000",
+      "hocKy": "2024.2",
+      "diemChuyenCan": 6.0,
+      "diemQuaTrinh": 7.0,
+      "diemCuoiKy": 8.0
+    },
+    {
+      "maSV": "B24DCGA111",
+      "maMonHoc": "BASE1001",
+      "hocKy": "2024.2",
+      "diemChuyenCan": 7.0,
+      "diemQuaTrinh": 9.0,
+      "diemCuoiKy": 8.0
+    },
+    {
+      "maSV": "B24DCXD001",
+      "maMonHoc": "CDIT2021",
+      "hocKy": "2024.2",
+      "diemChuyenCan": 7.0,
+      "diemQuaTrinh": 7.0,
+      "diemCuoiKy": 7.0
+    },
+    {
+      "maSV": "B24DCXD001",
+      "maMonHoc": "INT1011",
+      "hocKy": "2024.1",
+      "diemChuyenCan": 8.0,
+      "diemQuaTrinh": 7.0,
+      "diemCuoiKy": 8.0
+    },
+    {
+      "maSV": "B24DCXD001",
+      "maMonHoc": "BASE1000",
+      "hocKy": "2024.2",
+      "diemChuyenCan": 7.0,
+      "diemQuaTrinh": 9.0,
+      "diemCuoiKy": 9.0
+    },
+    {
+      "maSV": "B24DCXD001",
+      "maMonHoc": "BASE1001",
+      "hocKy": "2024.2",
+      "diemChuyenCan": 8.0,
+      "diemQuaTrinh": 8.0,
+      "diemCuoiKy": 8.0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="650.0" prefWidth="1200.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <TabPane tabClosingPolicy="UNAVAILABLE" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <tabs>
+                <Tab text="Quản lý Khoa">
+                    <content>
+                        <fx:include source="DepartmentView.fxml" />
+                    </content>
+                </Tab>
+
+                <Tab text="Quản lý Lớp">
+                    <content>
+                        <fx:include source="ClassView.fxml" />
+                    </content>
+                </Tab>
+
+                <Tab text="Quản lý Sinh viên">
+                    <content>
+                        <fx:include source="StudentView.fxml" />
+                    </content>
+                </Tab>
+
+                <Tab text="Quản lý Môn học">
+                    <content>
+                        <fx:include source="SubjectView.fxml" />
+                    </content>
+                </Tab>
+
+                <Tab text="Bảng điểm và Kết quả">
+                    <content>
+                        <fx:include source="GradeView.fxml" />
+                    </content>
+                </Tab>
+            </tabs>
+        </TabPane>
+    </children>
+</AnchorPane>
